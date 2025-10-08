@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - 貪食蛇</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐍 Snake Game - 貪食蛇</h1>
+        
+        <div class="game-info">
+            <div class="score-display">
+                <span>Score: <strong id="current-score">0</strong></span>
+                <span>High Score: <strong id="high-score">0</strong></span>
+            </div>
+            <div class="controls-info">
+                Use Arrow Keys or WASD to move
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+        <div class="game-controls">
+            <button id="start-btn" class="btn btn-primary">Start Game</button>
+            <button id="pause-btn" class="btn btn-secondary" disabled>Pause</button>
+            <button id="save-score-btn" class="btn btn-success">Save Score</button>
+            <button id="load-scores-btn" class="btn btn-info">View Saved Scores</button>
+        </div>
+
+        <div id="game-status" class="game-status"></div>
+
+        <div id="scores-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Saved Scores - 分數記錄</h2>
+                <div id="scores-list"></div>
+                <button id="download-scores-btn" class="btn btn-primary">Download scores.txt</button>
+            </div>
+        </div>
+
+        <div class="game-settings">
+            <div class="player-name-input">
+                <label for="player-name">Player Name:</label>
+                <input type="text" id="player-name" placeholder="Enter your name" value="Player1">
+            </div>
+            
+            <div class="difficulty-selector">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy (慢速)</option>
+                    <option value="medium" selected>Medium (中速)</option>
+                    <option value="hard">Hard (快速)</option>
+                    <option value="expert">Expert (極速)</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
