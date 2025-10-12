@@ -44,6 +44,17 @@ h1 {
     gap: 20px;
     font-size: 1.1em;
     color: #555;
+    flex-wrap: wrap;
+}
+
+.player1-score {
+    color: #2E7D32;
+    font-weight: 600;
+}
+
+.player2-score {
+    color: #1565C0;
+    font-weight: 600;
 }
 
 .controls-info {
@@ -126,16 +137,25 @@ h1 {
 }
 
 .player-name-input,
-.difficulty-selector {
+.difficulty-selector,
+.wall-wrap-option {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
 .player-name-input label,
-.difficulty-selector label {
+.difficulty-selector label,
+.wall-wrap-option label {
     font-weight: 600;
     color: #555;
+    cursor: pointer;
+}
+
+.wall-wrap-option input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
 }
 
 .player-name-input input {

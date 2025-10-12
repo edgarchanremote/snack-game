@@ -3,20 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Snake Game - 貪食蛇</title>
+    <title>Snake Game 2 Players - 貪食蛇</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        <h1>🐍 Snake Game - 貪食蛇</h1>
+        <h1>🐍 Snake Game (2 Players) - 貪食蛇</h1>
         
         <div class="game-info">
             <div class="score-display">
-                <span>Score: <strong id="current-score">0</strong></span>
+                <span class="player1-score">🟢 Player 1: <strong id="current-score-1">0</strong></span>
+                <span class="player2-score">🔵 Player 2: <strong id="current-score-2">0</strong></span>
                 <span>High Score: <strong id="high-score">0</strong></span>
             </div>
             <div class="controls-info">
-                Use Arrow Keys or WASD to move
+                Player 1: Arrow Keys | Player 2: WASD
             </div>
         </div>
 
@@ -54,6 +55,13 @@
                     <option value="hard">Hard (快速)</option>
                     <option value="expert">Expert (極速)</option>
                 </select>
+            </div>
+            
+            <div class="wall-wrap-option">
+                <label for="wall-wrap">
+                    <input type="checkbox" id="wall-wrap" checked>
+                    Wall Wrapping (穿牆)
+                </label>
             </div>
         </div>
     </div>
